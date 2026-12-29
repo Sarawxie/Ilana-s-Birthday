@@ -1,0 +1,74 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #fceafa,
+        #e9dcf8,
+        #f9e4f0
+    );
+    font-family: Georgia, serif;
+    color: #9475a9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.welcome {
+    padding: 30px;
+    animation: appear 1.5s ease;
+}
+
+.small-title {
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+}
+
+.moon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 55px;
+    font-weight: normal;
+ 
+.playlist {
+    margin-top: 40px;
+    max-width: 500px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.playlist h2 {
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.playlist p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.playlist iframe {
+    border: 2px solid white;
+    box-shadow: 0 5px 20px #c9afd566;
+}
+
+.playlist-note {
+    margin-top: 15px;
+    font-style: italic;
+}
